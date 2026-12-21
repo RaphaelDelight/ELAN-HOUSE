@@ -1,0 +1,765 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ÉLAN HOUSE — Private Luxury Hotels &amp; Sanctuaries</title>
+    <meta
+      name="description"
+      content="An intimate international collection of five-star boutique hotels and cliffside sanctuaries. Discover oceanfront suites, thermal wellness, fine dining, and unhurried coastal living."
+    />
+    <meta property="og:title" content="ÉLAN HOUSE — Private Luxury Hotels &amp; Sanctuaries" />
+    <meta
+      property="og:description"
+      content="An intimate international collection of five-star boutique hotels and cliffside sanctuaries crafted for quiet permanence."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#211D19" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- 1. Announcement Bar & 2. Transparent Luxury Navigation -->
+    <div class="site-chrome" id="siteChrome">
+      <div class="announcement-bar" id="announcementBar" role="region" aria-label="Seasonal notice">
+        <p class="announcement-text">
+          Autumn–Winter Season 2026–2027 &nbsp;·&nbsp; Complimentary private airport transfer on stays of four nights or longer
+        </p>
+        <button
+          type="button"
+          class="announcement-close"
+          id="dismissAnnouncement"
+          aria-label="Dismiss seasonal notice"
+        >
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+
+      <header class="site-header" id="siteHeader">
+        <a href="#top" class="brand-wordmark" aria-label="Élan House Home">ÉLAN HOUSE</a>
+
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <a href="#suites" class="nav-link">Suites</a>
+          <a href="#experiences" class="nav-link">Experiences</a>
+          <a href="#destinations" class="nav-link">Destinations</a>
+          <a href="#dining" class="nav-link">Dining</a>
+          <a href="#testimonials" class="nav-link">Voices</a>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="btn-header-reserve" data-open-reserve="stay">Reserve</button>
+          <button
+            type="button"
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobileDrawer"
+          >
+            <span class="menu-line"></span>
+            <span class="menu-line"></span>
+          </button>
+        </div>
+      </header>
+    </div>
+
+    <!-- Mobile Editorial Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+      <div class="mobile-drawer-inner">
+        <div class="mobile-drawer-top">
+          <span class="brand-wordmark">ÉLAN HOUSE</span>
+          <button type="button" class="drawer-close" id="menuClose" aria-label="Close navigation menu">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <nav class="mobile-nav-links" aria-label="Mobile sections">
+          <a href="#introduction" class="mobile-nav-link">01. Our Story</a>
+          <a href="#suites" class="mobile-nav-link">02. Rooms &amp; Suites</a>
+          <a href="#experiences" class="mobile-nav-link">03. Experiences</a>
+          <a href="#destinations" class="mobile-nav-link">04. Destinations</a>
+          <a href="#dining" class="mobile-nav-link">05. Atelier Solis</a>
+          <a href="#testimonials" class="mobile-nav-link">06. Guest Voices</a>
+        </nav>
+        <div class="mobile-drawer-foot">
+          <button type="button" class="btn-primary btn-block" data-open-reserve="stay">Reserve Your Stay</button>
+          <p class="mobile-drawer-note">Concierge Desk &nbsp;·&nbsp; +39 089 555 0194</p>
+        </div>
+      </div>
+    </div>
+
+    <main id="main-content">
+      <!-- 3. Cinematic Full-Screen Hero -->
+      <section class="hero" id="top" aria-label="Welcome to Élan House">
+        <div class="hero-media">
+          <img
+            src="/assets/aistudio/image_69e5b0fb.png"
+            alt="Twilight infinity pool and open timber pavilion at Élan House overlooking calm ocean horizon and palms"
+            class="hero-img"
+            referrerpolicy="no-referrer"
+            fetchpriority="high"
+          />
+          <div class="hero-scrim" aria-hidden="true"></div>
+        </div>
+
+        <div class="hero-content container">
+          <div class="hero-copy">
+            <p class="hero-kicker">Amalfi &nbsp;·&nbsp; Uluwatu &nbsp;·&nbsp; Comporta &nbsp;·&nbsp; Kyoto</p>
+            <h1 class="hero-title">Quiet sanctuary, by the horizon.</h1>
+            <p class="hero-subtitle">
+              Intimate architectural houses shaped by limestone, warm timber, and unhurried coastal hospitality.
+            </p>
+            <div class="hero-actions">
+              <button type="button" class="btn-primary" data-open-reserve="stay">Reserve a Suite</button>
+              <a href="#suites" class="btn-text-light">Explore Accommodations</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Docked Quick Reservation Bar -->
+        <form class="booking-bar" id="heroBookingBar" aria-label="Quick reservation search">
+          <div class="booking-field">
+            <label for="barCheckIn" class="booking-label">Check-in</label>
+            <input type="date" id="barCheckIn" name="checkIn" class="booking-input" required />
+          </div>
+          <div class="booking-divider" aria-hidden="true"></div>
+          <div class="booking-field">
+            <label for="barCheckOut" class="booking-label">Check-out</label>
+            <input type="date" id="barCheckOut" name="checkOut" class="booking-input" required />
+          </div>
+          <div class="booking-divider" aria-hidden="true"></div>
+          <div class="booking-field">
+            <label for="barGuests" class="booking-label">Guests</label>
+            <select id="barGuests" name="guests" class="booking-input booking-select">
+              <option value="1">1 Guest</option>
+              <option value="2" selected>2 Guests</option>
+              <option value="3">3 Guests</option>
+              <option value="4">4 Guests</option>
+              <option value="5">5 Guests</option>
+              <option value="6">6 Guests</option>
+            </select>
+          </div>
+          <div class="booking-divider" aria-hidden="true"></div>
+          <div class="booking-field">
+            <label for="barHouse" class="booking-label">Sanctuary</label>
+            <select id="barHouse" name="house" class="booking-input booking-select">
+              <option value="Uluwatu Cliffside">Uluwatu Cliffside</option>
+              <option value="Ravello Terrace">Ravello Terrace</option>
+              <option value="Comporta Dunes">Comporta Dunes</option>
+              <option value="Kyoto Valley">Kyoto Valley</option>
+            </select>
+          </div>
+          <button type="submit" class="booking-submit">Check Availability</button>
+        </form>
+      </section>
+
+      <!-- 4. Brand Introduction -->
+      <section class="section section-ivory" id="introduction">
+        <div class="container intro-grid">
+          <div class="intro-copy reveal">
+            <p class="section-eyebrow">The Philosophy</p>
+            <h2 class="section-title">Hospitality pared back to what endures.</h2>
+            <p class="body-prose">
+              Founded in 2018 by architects and restaurateurs seeking an antidote to hurried grand hotels, Élan House restores small, storied coastal and valley properties into private residences of thirty-two suites or fewer.
+            </p>
+            <p class="body-prose">
+              Every material is drawn from its surroundings: hand-quarried travertine, brushed espresso walnut, unbleached linen, and daylight measured to slow the pulse from the moment you arrive.
+            </p>
+            <dl class="intro-metrics">
+              <div class="metric-item">
+                <dt class="metric-label">Private Suites</dt>
+                <dd class="metric-value tabular">32</dd>
+              </div>
+              <div class="metric-item">
+                <dt class="metric-label">Global Houses</dt>
+                <dd class="metric-value tabular">4</dd>
+              </div>
+              <div class="metric-item">
+                <dt class="metric-label">Host-to-Guest Ratio</dt>
+                <dd class="metric-value tabular">2:1</dd>
+              </div>
+            </dl>
+          </div>
+
+          <figure class="intro-media reveal reveal-delay">
+            <div class="media-frame aspect-4-3">
+              <img
+                src="/src/assets/images/elan_architectural_exterior_1797857629514.jpg"
+                alt="Limestone colonnade and cliffside pool exterior of Élan House surrounded by olive trees"
+                class="cover-img"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+            <figcaption class="media-caption">
+              Ravello Terrace &nbsp;·&nbsp; Hand-dressed limestone colonnades overlooking the Tyrrhenian Sea
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- 5. Signature Rooms & Suites -->
+      <section class="section section-sand-soft" id="suites">
+        <div class="container">
+          <div class="section-header-row reveal">
+            <div>
+              <p class="section-eyebrow">Accommodations</p>
+              <h2 class="section-title">Signature Rooms &amp; Suites</h2>
+            </div>
+            <div class="filter-bar" role="tablist" aria-label="Filter accommodations by category">
+              <button type="button" class="filter-btn is-active" role="tab" aria-selected="true" data-suite-filter="all">All Suites</button>
+              <button type="button" class="filter-btn" role="tab" aria-selected="false" data-suite-filter="oceanfront">Oceanfront</button>
+              <button type="button" class="filter-btn" role="tab" aria-selected="false" data-suite-filter="cliff">Cliff &amp; Pool</button>
+              <button type="button" class="filter-btn" role="tab" aria-selected="false" data-suite-filter="penthouse">Penthouse</button>
+            </div>
+          </div>
+
+          <div class="suites-grid" id="suitesGrid" aria-live="polite">
+            <!-- Populated and filtered via Vanilla JavaScript -->
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Experiences -->
+      <section class="section section-ivory" id="experiences">
+        <div class="container">
+          <div class="section-header-stack reveal">
+            <p class="section-eyebrow">Curated Days</p>
+            <h2 class="section-title">Experiences shaped around stillness and place.</h2>
+          </div>
+
+          <div class="experience-showcase reveal">
+            <div class="experience-tabs" role="tablist" aria-label="Resort experiences">
+              <button
+                type="button"
+                class="exp-tab is-active"
+                role="tab"
+                aria-selected="true"
+                data-exp-index="0"
+              >
+                <span class="exp-tab-num tabular">01</span>
+                <span class="exp-tab-body">
+                  <span class="exp-tab-title">Thermal Wellness</span>
+                  <span class="exp-tab-sub">Carved travertine bathhouse &amp; botanical rituals</span>
+                </span>
+              </button>
+              <button
+                type="button"
+                class="exp-tab"
+                role="tab"
+                aria-selected="false"
+                data-exp-index="1"
+              >
+                <span class="exp-tab-num tabular">02</span>
+                <span class="exp-tab-body">
+                  <span class="exp-tab-title">Private Excursions</span>
+                  <span class="exp-tab-sub">Classic wooden yacht charters along hidden coves</span>
+                </span>
+              </button>
+              <button
+                type="button"
+                class="exp-tab"
+                role="tab"
+                aria-selected="false"
+                data-exp-index="2"
+              >
+                <span class="exp-tab-num tabular">03</span>
+                <span class="exp-tab-body">
+                  <span class="exp-tab-title">Evening Gastronomy</span>
+                  <span class="exp-tab-sub">Candlelit cellar tastings &amp; coastal hearth dining</span>
+                </span>
+              </button>
+              <button
+                type="button"
+                class="exp-tab"
+                role="tab"
+                aria-selected="false"
+                data-exp-index="3"
+              >
+                <span class="exp-tab-num tabular">04</span>
+                <span class="exp-tab-body">
+                  <span class="exp-tab-title">Stillness &amp; Ritual</span>
+                  <span class="exp-tab-sub">Dawn breathwork, cliffside tea &amp; private pools</span>
+                </span>
+              </button>
+            </div>
+
+            <div class="experience-panel" id="experiencePanel" role="tabpanel">
+              <div class="media-frame aspect-4-3 experience-img-wrap">
+                <img
+                  id="expImage"
+                  src="/src/assets/images/elan_wellness_spa_1797857632110.jpg"
+                  alt="Sunlit monolithic travertine thermal soaking pool inside the Élan House spa sanctuary"
+                  class="cover-img"
+                  loading="lazy"
+                  referrerpolicy="no-referrer"
+                />
+              </div>
+              <div class="experience-detail">
+                <p class="exp-detail-meta" id="expMeta">Daily &nbsp;·&nbsp; 08:00 – 21:00 &nbsp;·&nbsp; Private Suites Available</p>
+                <h3 class="exp-detail-title" id="expTitle">The Travertine Bathhouse</h3>
+                <p class="body-prose" id="expDescription">
+                  Fed by mineral-warmed spring water beneath a slatted limestone skylight, our bathhouse pairs three sequential soaking basins with cold cedar plunges, sound stillness rooms, and wild-harvested botanical body rituals tailored to the season.
+                </p>
+                <button type="button" class="btn-outline-dark" id="expReserveBtn" data-open-reserve="experience">
+                  Inquire With Concierge
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Cinematic Destination Showcase -->
+      <section class="section-dark destinations-section" id="destinations" aria-label="Global destinations">
+        <div class="destination-backdrop">
+          <img
+            id="destImage"
+            src="/src/assets/images/elan_destination_coast_1797857631569.jpg"
+            alt="Terraced sandstone cliffs and classic white yacht anchored in a secluded cove at golden hour"
+            class="dest-bg-img"
+            loading="lazy"
+            referrerpolicy="no-referrer"
+          />
+          <div class="dest-scrim" aria-hidden="true"></div>
+        </div>
+
+        <div class="container destination-content">
+          <div class="dest-top">
+            <div>
+              <p class="section-eyebrow eyebrow-gold">The Collection</p>
+              <h2 class="section-title title-light">Four houses, one unhurried rhythm.</h2>
+            </div>
+            <div class="dest-selector" role="tablist" aria-label="Select destination">
+              <button type="button" class="dest-tab is-active" role="tab" aria-selected="true" data-dest-index="0">Uluwatu</button>
+              <button type="button" class="dest-tab" role="tab" aria-selected="false" data-dest-index="1">Ravello</button>
+              <button type="button" class="dest-tab" role="tab" aria-selected="false" data-dest-index="2">Comporta</button>
+              <button type="button" class="dest-tab" role="tab" aria-selected="false" data-dest-index="3">Kyoto</button>
+            </div>
+          </div>
+
+          <div class="dest-bottom">
+            <div class="dest-copy">
+              <p class="dest-coords tabular" id="destCoords">8.8291° S, 115.0849° E &nbsp;·&nbsp; Bali, Indonesia</p>
+              <h3 class="dest-name" id="destName">Élan House Uluwatu</h3>
+              <p class="dest-desc" id="destDesc">
+                Perched sixty meters above the Indian Ocean, our flagship sanctuary frames twilight horizons through cantilevered teak pavilions, private reflection pools, and coral-stone stairways descending to a quiet cove.
+              </p>
+            </div>
+            <div class="dest-facts">
+              <div class="dest-fact">
+                <span class="dest-fact-label">Best Season</span>
+                <span class="dest-fact-value" id="destSeason">April – October</span>
+              </div>
+              <div class="dest-fact">
+                <span class="dest-fact-label">Sanctuaries</span>
+                <span class="dest-fact-value tabular" id="destCount">14 Cliff Villas</span>
+              </div>
+              <div class="dest-fact">
+                <span class="dest-fact-label">From</span>
+                <span class="dest-fact-value tabular" id="destRate">$1,280 / night</span>
+              </div>
+              <button type="button" class="btn-gold" id="destReserveBtn">Reserve This House</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. Exclusive Dining Experience -->
+      <section class="section section-ivory" id="dining">
+        <div class="container">
+          <div class="dining-hero-media reveal">
+            <div class="media-frame aspect-16-9">
+              <img
+                src="/src/assets/images/elan_fine_dining_1797857631159.jpg"
+                alt="Candlelit espresso walnut tables beneath arched plaster walls overlooking the sea at twilight at Atelier Solis"
+                class="cover-img"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+          </div>
+
+          <div class="dining-grid reveal">
+            <div class="dining-lead">
+              <p class="section-eyebrow">Culinary Table</p>
+              <h2 class="section-title">Atelier Solis</h2>
+              <p class="body-prose">
+                Guided by olive-wood embers, line-caught coastal fish, and heirloom produce harvested from our hillside terraces each morning. Dinner unfolds across twenty-eight seats beneath vaulted plaster arches overlooking the dusk horizon.
+              </p>
+              <p class="dining-hours">
+                Lunch 12:30 – 15:00 &nbsp;·&nbsp; Dinner 19:00 – 22:30 &nbsp;·&nbsp; Private Cellar by Appointment
+              </p>
+              <button type="button" class="btn-primary" data-open-reserve="dining">Reserve a Table</button>
+            </div>
+
+            <div class="dining-menu" aria-label="Seasonal tasting menu highlights">
+              <h3 class="menu-heading">Autumn Tasting Highlights</h3>
+              <ul class="menu-list">
+                <li class="menu-row">
+                  <div>
+                    <p class="menu-dish">Charred Sea Bream Crudo</p>
+                    <p class="menu-note">Bergamot oil, wild fennel pollen, flaky Amalfi salt</p>
+                  </div>
+                  <span class="menu-course">First</span>
+                </li>
+                <li class="menu-row">
+                  <div>
+                    <p class="menu-dish">Smoked Heirloom Squash Agnolotti</p>
+                    <p class="menu-note">Brown butter emulsion, aged pecorino, toasted sage</p>
+                  </div>
+                  <span class="menu-course">Second</span>
+                </li>
+                <li class="menu-row">
+                  <div>
+                    <p class="menu-dish">Wood-Roasted John Dory</p>
+                    <p class="menu-note">Saffron shellfish broth, blistered coastal greens</p>
+                  </div>
+                  <span class="menu-course">Main</span>
+                </li>
+                <li class="menu-row">
+                  <div>
+                    <p class="menu-dish">Fig Leaf &amp; Roasted Honey Custard</p>
+                    <p class="menu-note">Crisped almond tuile, dark espresso caramel</p>
+                  </div>
+                  <span class="menu-course">Sweet</span>
+                </li>
+                <li class="menu-row menu-row-pairing">
+                  <div>
+                    <p class="menu-dish">Seven-Course Tasting Menu</p>
+                    <p class="menu-note">Optional low-intervention coastal wine pairing</p>
+                  </div>
+                  <span class="menu-price tabular">$240 / $390</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. Guest Testimonials -->
+      <section class="section section-sand-soft" id="testimonials" aria-label="Guest testimonials">
+        <div class="container testimonial-wrap reveal">
+          <div class="testimonial-head">
+            <p class="section-eyebrow">Guest Voices</p>
+            <div class="testimonial-controls">
+              <span class="testimonial-counter tabular" id="testimonialCounter">01 / 03</span>
+              <button type="button" class="icon-nav-btn" id="prevTestimonial" aria-label="Previous guest reflection">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M19 12H5M11 6l-6 6 6 6" />
+                </svg>
+              </button>
+              <button type="button" class="icon-nav-btn" id="nextTestimonial" aria-label="Next guest reflection">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <figure class="testimonial-stage" aria-live="polite">
+            <blockquote class="testimonial-quote" id="testimonialQuote">
+              “We arrived intending to stay four nights and extended to nine. Nothing announces itself loudly here — only the exact temperature of the bathhouse, the silence of the terrace at dawn, and staff who remember how you take your morning tea before you ask.”
+            </blockquote>
+            <figcaption class="testimonial-author">
+              <span class="author-name" id="testimonialAuthor">Camille Laurent</span>
+              <span class="author-sep" aria-hidden="true">·</span>
+              <span class="author-meta" id="testimonialMeta">Architectural Editor, Paris &nbsp;·&nbsp; Stayed in the Horizon Suite, Ravello</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- 10. Final Reservation-Focused CTA -->
+      <section class="cta-banner" aria-label="Reserve your stay">
+        <div class="cta-media">
+          <img
+            src="/src/assets/images/elan_cliff_villa_1797857630167.jpg"
+            alt="Private cliffside villa terrace looking out over misty coastal palms and sunset ocean"
+            class="cover-img"
+            loading="lazy"
+            referrerpolicy="no-referrer"
+          />
+          <div class="cta-scrim" aria-hidden="true"></div>
+        </div>
+        <div class="container cta-inner reveal">
+          <p class="section-eyebrow eyebrow-gold">Private Reservations</p>
+          <h2 class="cta-title">Reserve your stillness.</h2>
+          <p class="cta-subtitle">
+            Direct bookings include daily breakfast at Atelier Solis, private thermal bathhouse access, and priority villa allocation.
+          </p>
+          <div class="cta-actions">
+            <button type="button" class="btn-gold" data-open-reserve="stay">Begin Reservation Request</button>
+            <button type="button" class="btn-text-light" data-open-reserve="dining">Speak With Concierge</button>
+          </div>
+          <p class="cta-note">
+            Demonstration booking interface — live inventory and confirmed bookings require a connected reservation backend.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- 11. Elegant Multi-Column Footer -->
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand-col">
+          <a href="#top" class="brand-wordmark footer-wordmark">ÉLAN HOUSE</a>
+          <p class="footer-manifesto">
+            An independent collection of intimate coastal and valley houses dedicated to quiet architecture, local craft, and unhurried time.
+          </p>
+          <div class="footer-downloads" aria-label="Template package downloads">
+            <span class="footer-dl-label">Template Files</span>
+            <a href="/downloads/elan-house.html" download="elan-house.html" class="footer-dl-link">elan-house.html</a>
+            <span aria-hidden="true" class="footer-dl-sep">·</span>
+            <a href="/downloads/elan-house.zip" download="elan-house.zip" class="footer-dl-link">elan-house.zip</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="#introduction">Our Philosophy</a></li>
+            <li><a href="#suites">Rooms &amp; Suites</a></li>
+            <li><a href="#experiences">Wellness &amp; Ritual</a></li>
+            <li><a href="#dining">Atelier Solis</a></li>
+            <li><a href="#testimonials">Guest Voices</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Sanctuaries</h3>
+          <ul class="footer-links">
+            <li><button type="button" class="footer-text-btn" data-jump-dest="0">Uluwatu Cliffside</button></li>
+            <li><button type="button" class="footer-text-btn" data-jump-dest="1">Ravello Terrace</button></li>
+            <li><button type="button" class="footer-text-btn" data-jump-dest="2">Comporta Dunes</button></li>
+            <li><button type="button" class="footer-text-btn" data-jump-dest="3">Kyoto Valley</button></li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-newsletter-col">
+          <h3 class="footer-heading">Seasonal Dispatches</h3>
+          <p class="footer-note">
+            Occasional notes on new houses, guest chef residencies, and private seasonal openings.
+          </p>
+          <form class="newsletter-form" id="newsletterForm" novalidate>
+            <label for="newsletterEmail" class="sr-only">Email address</label>
+            <input
+              type="email"
+              id="newsletterEmail"
+              name="email"
+              class="newsletter-input"
+              placeholder="Email address"
+              autocomplete="email"
+              required
+            />
+            <button type="submit" class="newsletter-submit">Subscribe</button>
+          </form>
+          <p class="newsletter-feedback" id="newsletterFeedback" role="status" aria-live="polite"></p>
+          <p class="footer-contact">
+            reservations@elanhouse.com &nbsp;·&nbsp; +39 089 555 0194
+          </p>
+        </div>
+      </div>
+
+      <div class="container footer-bottom">
+        <p>&copy; 2026 Élan House Hospitality. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="#top">Privacy</a>
+          <span aria-hidden="true">·</span>
+          <a href="#top">Terms</a>
+          <span aria-hidden="true">·</span>
+          <a href="#top">Accessibility</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Suite Detail Modal -->
+    <div class="modal-backdrop" id="suiteModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="suiteModalTitle">
+      <div class="modal-panel suite-modal-panel">
+        <button type="button" class="modal-close" id="suiteModalClose" aria-label="Close suite details">
+          <span aria-hidden="true">&times;</span>
+        </button>
+        <div class="suite-modal-grid">
+          <div class="suite-modal-media">
+            <img id="suiteModalImg" src="" alt="" class="cover-img" referrerpolicy="no-referrer" />
+          </div>
+          <div class="suite-modal-body">
+            <p class="section-eyebrow" id="suiteModalCategory">Oceanfront</p>
+            <h2 class="suite-modal-title" id="suiteModalTitle">Suite Name</h2>
+            <p class="suite-modal-specs tabular" id="suiteModalSpecs"></p>
+            <p class="body-prose" id="suiteModalDesc"></p>
+            <h3 class="suite-modal-subhead">Inclusions &amp; Appointments</h3>
+            <ul class="suite-amenity-list" id="suiteModalAmenities"></ul>
+            <div class="suite-modal-footer">
+              <div>
+                <span class="suite-rate-label">Nightly Rate From</span>
+                <span class="suite-rate-value tabular" id="suiteModalRate"></span>
+              </div>
+              <button type="button" class="btn-primary" id="suiteModalReserveBtn">Reserve This Suite</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Interactive Reservation Drawer / Modal -->
+    <div class="drawer-backdrop" id="reserveDrawer" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="reserveTitle">
+      <div class="drawer-panel">
+        <div class="drawer-header">
+          <div>
+            <p class="section-eyebrow">Private Concierge</p>
+            <h2 class="drawer-title" id="reserveTitle">Reservation Request</h2>
+          </div>
+          <button type="button" class="modal-close" id="reserveClose" aria-label="Close reservation drawer">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+
+        <div class="backend-notice" role="note">
+          <strong>Front-end preview:</strong> This interactive interface calculates estimated stays locally. Actual availability checks and booking confirmation require a connected reservation backend (PMS / booking engine API).
+        </div>
+
+        <div class="inquiry-switch" role="tablist" aria-label="Inquiry type">
+          <button type="button" class="inquiry-btn is-active" role="tab" aria-selected="true" data-inquiry="stay">Stay Request</button>
+          <button type="button" class="inquiry-btn" role="tab" aria-selected="false" data-inquiry="dining">Dining Table</button>
+          <button type="button" class="inquiry-btn" role="tab" aria-selected="false" data-inquiry="experience">Experience</button>
+        </div>
+
+        <form class="reserve-form" id="reserveForm" novalidate>
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="resHouse" class="form-label">Sanctuary</label>
+              <select id="resHouse" name="house" class="form-control">
+                <option value="Uluwatu Cliffside">Uluwatu Cliffside, Bali</option>
+                <option value="Ravello Terrace">Ravello Terrace, Amalfi</option>
+                <option value="Comporta Dunes">Comporta Dunes, Portugal</option>
+                <option value="Kyoto Valley">Kyoto Valley, Japan</option>
+              </select>
+            </div>
+            <div class="form-group" id="suiteSelectGroup">
+              <label for="resSuite" class="form-label">Suite Selection</label>
+              <select id="resSuite" name="suite" class="form-control"></select>
+            </div>
+            <div class="form-group is-hidden" id="seatingSelectGroup">
+              <label for="resSeating" class="form-label">Preferred Seating</label>
+              <select id="resSeating" name="seating" class="form-control">
+                <option value="12:30 Lunch — Terrace">12:30 Lunch — Terrace</option>
+                <option value="19:00 Dinner — Arched Hall">19:00 Dinner — Arched Hall</option>
+                <option value="20:30 Dinner — Horizon Table">20:30 Dinner — Horizon Table</option>
+                <option value="Private Wine Cellar">Private Wine Cellar</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="resCheckIn" class="form-label" id="resDateLabel">Check-in</label>
+              <input type="date" id="resCheckIn" name="checkIn" class="form-control" required />
+            </div>
+            <div class="form-group" id="checkOutGroup">
+              <label for="resCheckOut" class="form-label">Check-out</label>
+              <input type="date" id="resCheckOut" name="checkOut" class="form-control" required />
+            </div>
+          </div>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <span class="form-label">Adults</span>
+              <div class="stepper">
+                <button type="button" class="stepper-btn" data-step="adults" data-delta="-1" aria-label="Decrease adults">&minus;</button>
+                <span class="stepper-val tabular" id="adultsVal">2</span>
+                <button type="button" class="stepper-btn" data-step="adults" data-delta="1" aria-label="Increase adults">+</button>
+              </div>
+            </div>
+            <div class="form-group">
+              <span class="form-label">Children</span>
+              <div class="stepper">
+                <button type="button" class="stepper-btn" data-step="children" data-delta="-1" aria-label="Decrease children">&minus;</button>
+                <span class="stepper-val tabular" id="childrenVal">0</span>
+                <button type="button" class="stepper-btn" data-step="children" data-delta="1" aria-label="Increase children">+</button>
+              </div>
+            </div>
+          </div>
+
+          <fieldset class="addons-group" id="addonsGroup">
+            <legend class="form-label">Optional Enhancements</legend>
+            <label class="addon-row">
+              <input type="checkbox" value="280" data-addon="Private Airport Transfer" />
+              <span class="addon-name">Private Airport Transfer</span>
+              <span class="addon-price tabular">+$280</span>
+            </label>
+            <label class="addon-row">
+              <input type="checkbox" value="420" data-addon="Couples Thermal Ritual" />
+              <span class="addon-name">Couples Thermal Ritual (90 min)</span>
+              <span class="addon-price tabular">+$420</span>
+            </label>
+            <label class="addon-row">
+              <input type="checkbox" value="890" data-addon="Sunset Wooden Yacht Charter" />
+              <span class="addon-name">Sunset Wooden Yacht Charter</span>
+              <span class="addon-price tabular">+$890</span>
+            </label>
+          </fieldset>
+
+          <div class="form-row-2">
+            <div class="form-group">
+              <label for="resName" class="form-label">Full Name</label>
+              <input type="text" id="resName" name="fullName" class="form-control" placeholder="Elena Moretti" required />
+            </div>
+            <div class="form-group">
+              <label for="resEmail" class="form-label">Email Address</label>
+              <input type="email" id="resEmail" name="email" class="form-control" placeholder="name@example.com" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="resNotes" class="form-label">Special Requests (optional)</label>
+            <textarea id="resNotes" name="notes" rows="2" class="form-control" placeholder="Arrival time, dietary preferences, or celebration notes"></textarea>
+          </div>
+
+          <div class="estimate-box" id="estimateBox">
+            <div class="estimate-line">
+              <span id="estimateSummary">2 nights &nbsp;·&nbsp; Horizon Oceanfront Suite</span>
+              <span class="tabular" id="estimateSubtotal">$2,560</span>
+            </div>
+            <div class="estimate-line estimate-sub" id="estimateAddonsRow">
+              <span>Selected enhancements</span>
+              <span class="tabular" id="estimateAddons">$0</span>
+            </div>
+            <div class="estimate-line estimate-total">
+              <span>Estimated Total (incl. taxes)</span>
+              <span class="tabular" id="estimateTotal">$2,816</span>
+            </div>
+          </div>
+
+          <p class="form-error" id="reserveError" role="alert"></p>
+          <button type="submit" class="btn-primary btn-block" id="reserveSubmitBtn">Prepare Reservation Request</button>
+        </form>
+
+        <div class="reserve-confirmation is-hidden" id="reserveConfirmation" aria-live="polite">
+          <p class="section-eyebrow">Request Preview Prepared</p>
+          <h3 class="confirm-title">Thank you, <span id="confirmGuest"></span>.</h3>
+          <p class="body-prose">
+            Your draft inquiry (<strong class="tabular" id="confirmRef"></strong>) has been assembled locally for <strong id="confirmDetail"></strong>.
+          </p>
+          <div class="confirm-summary" id="confirmSummary"></div>
+          <p class="confirm-disclaimer">
+            No payment has been charged and no live booking has been created. Connect this form to your booking engine or PMS endpoint to confirm reservations in production.
+          </p>
+          <div class="confirm-actions">
+            <button type="button" class="btn-primary" id="confirmResetBtn">New Inquiry</button>
+            <button type="button" class="btn-outline-dark" id="confirmDoneBtn">Return to Site</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

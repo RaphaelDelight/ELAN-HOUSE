@@ -1,0 +1,6 @@
+{
+  "name": "ÉLAN HOUSE",
+  "description": "An ultra-luxury international boutique hotel and resort experience featuring editorial typography, curated suites, wellness sanctuaries, fine dining, and an interactive reservation interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
